@@ -1,0 +1,6 @@
+# Git and reproducibility
+
+- Inspect worktree state before edits; preserve unrelated user changes and history. Avoid force resets and broad cleanup. Review affected diffs; use `git diff --check` on relevant paths where practical. Do not audit the entire repository for small changes.
+- Create local commits only when requested by the user or required by established project instructions. Keep them focused; review staged paths and avoid unrelated changes, secrets, empty commits and mixing pre-existing staged work. If safe separation is unclear, leave changes uncommitted and report the blocker. Never push without explicit authorization.
+- For affected files, ensure `.gitignore` does not hide required sources, editable Blender/rig/Action data, manifests, setup scripts or templates. Exclude disposable outputs and machine secrets. Respect licenses and large-asset conventions; document reproducible retrieval if necessary. Prefer configurable/project-relative paths.
+- Update relevant docs only when the change materially affects their accuracy or reproducibility. Keep AGENTS.md stable; put temporary progress elsewhere. Document actual behavior, not intended results. No general repository cleanup or fresh-clone audit for an unrelated small edit.

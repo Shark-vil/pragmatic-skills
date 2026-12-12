@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pragmatic"
+  short_description: "Focused coding, game, Blender and animation workflows"
+  default_prompt: "Use $pragmatic to implement and verify this task within its scope, with minimal necessary effort."
